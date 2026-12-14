@@ -1,4 +1,3 @@
-# ense352-final-review-ref3
 <h3> ref 3 notes</h3>
 
 1. True or false: Microcontrollers are normally less expensive than microprocessors.
@@ -806,6 +805,7 @@ the 16 bits of the 32-bit register.
         - LDRSH R0, [R1] ; R0=0000 0000 0000 0000 0000 0001 0000 0100
     - The sign bit of the 16-bit data is copied to the rest of the 32-bit register.
 - calculate sum of signed numbers example:
+
 ```asm
     AREA PROG, CODE, READONLY
     LDR R0, = signData
@@ -825,10 +825,13 @@ HERE B HERE
     SUM DCD 0
     END 
 ```
+
 <h1>Chapter 6</h1>
+
 - The rate of data transfer is generally called bus bandwidth. In other words, bus bandwidth is a
 measure of how fast buses transfer information between the CPU and memory or peripherals. The wider
 the data bus, the higher the bus bandwidth.
+
 - LDR R2, =0x7698E39F ; R2=0x7698E39F
 - LDR R1, =0x80000000
 - STR R2, [R1]
@@ -838,7 +841,9 @@ the data bus, the higher the bus bandwidth.
         - Location 80000001 = (E3)
         - Location 80000002 = (98)
         - Location 80000003 = (76)
+
 <h1>Chapter 7 </h1>
+
 - The char data type is a byte size data whose bits are designated as D7-D0.
 - The short int (or usually referring as short) data type is a 2-byte size data whose bits are designated
 as D15-D0. It can be signed or unsigned. In the signed format, the D15 bit is used for the + or - sign and
@@ -863,4 +868,5 @@ signed or unsigned. In the signed format the D63 bit is used for the + or - sign
 - To toggle bit(s) in a register,
     - register ^= MASK;
 <h1> Chapter 8</h1>
+
 - General Purpose I/O (GPIO): The GPIO ports are used for interfacing devices such as LEDs, switches, LCD, keypad, and so on.
